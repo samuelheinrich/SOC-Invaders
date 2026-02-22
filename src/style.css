@@ -1,0 +1,51 @@
+:root {
+  --bg0: #010104;
+  --bg1: #0d2756;
+  --grid: rgba(162, 229, 238, 0.075);
+  --text: #e1ecf1;
+  --muted: rgba(225, 236, 241, 0.7);
+  --neon-blue: #0ba1e0;
+  --neon-cyan: #a2e5ee;
+  --accent-orange: #f15e0b;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background:
+    radial-gradient(700px 460px at 22% 20%, rgba(241, 94, 11, 0.22) 0%, rgba(241, 94, 11, 0) 55%),
+    radial-gradient(1000px 700px at 65% 15%, rgba(11, 161, 224, 0.22) 0%, rgba(11, 161, 224, 0) 55%),
+    radial-gradient(1200px 900px at 50% 35%, rgba(162, 229, 238, 0.10) 0%, rgba(162, 229, 238, 0) 60%),
+    radial-gradient(1200px 700px at 30% 10%, var(--bg1) 0%, var(--bg0) 58%, #000 100%);
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
+
+#app {
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+canvas {
+  image-rendering: pixelated;
+  touch-action: none;
+  box-shadow:
+    0 0 0 2px rgba(162, 229, 238, 0.12),
+    0 20px 80px rgba(0, 0, 0, 0.6);
+  border-radius: 14px;
+  max-width: 100vw;
+  max-height: 100vh;
+}
+
+@media (max-width: 720px) {
+  #app {
+    place-items: stretch;
+  }
+  canvas {
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
